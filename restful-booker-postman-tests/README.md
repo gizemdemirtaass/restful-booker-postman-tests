@@ -17,5 +17,10 @@ This repository contains a Postman collection created to test the RESTful Booker
 3. Select the environment
 4. Run the collection
 
+## Notes
+This collection uses dynamic variables and pre-request scripts
+to handle authentication and data flow between requests.
+
+
 ## API Reference
 https://restful-booker.herokuapp.com/apidoc/index.html
